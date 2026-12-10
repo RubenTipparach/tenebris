@@ -1,6 +1,6 @@
 ---
 name: block-textures
-description: Make a new terrain block for the Tenebris JS client - a biome's own ground (a forest floor, savanna grass, moss, needle duff, a new planet's soil), or any block that needs its own look - as pixel art drawn in code from one palette, wired through the block table, and checked on the block audit sheet. Use whenever a biome needs a different look ("more textures for different biomes", "new ground for the desert", "this biome looks like that one"), a new block or block texture is asked for, or someone suggests tinting/recolouring terrain per biome (don't: draw a new block).
+description: "Make a new terrain block for the Tenebris JS client - a biome's own ground (a forest floor, savanna grass, moss, needle duff, a new planet's soil), or any block that needs its own look - as pixel art drawn in code from one palette, wired through the block table, and checked on the block audit sheet. Use whenever a biome needs a different look (\"more textures for different biomes\", \"new ground for the desert\", \"this biome looks like that one\"), a new block or block texture is asked for, or someone suggests tinting/recolouring terrain per biome (don't: draw a new block)."
 ---
 
 # Block textures, the Pale Blue Dot way
