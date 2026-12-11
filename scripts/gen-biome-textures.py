@@ -3,7 +3,7 @@
 
 A biome's look is always its OWN block with its own texture - never a tint
 of another block (CLAUDE.md). Drawn the way Pale Blue Dot draws pixel art
-(its balatro-pixel-art skill), in stdlib Python:
+(its pixel-art skill), in stdlib Python:
 
 - every colour drawn comes from one palette, Sweaft-64; `check()` refuses
   to write a texture with a pixel off it (the game's own soil texture,

@@ -34,7 +34,7 @@ they disagree with this note, this note wins.
   only controls stay on screen: the crosshair, the hotbar, the compass bar (a navigation control) and transient
   prompts. Everything else is a menu screen that holds the pointer (`MenuOpen`) and closes on Escape.
 - **The look is stone and carved wood** (owner, 2026-11-14), drawn as pixel art in the game's style
-  (`docs/mockups/ART-DIRECTION.md`; art with the `balatro-pixel-art` kit, `tools/art/ui_art.py`). Panels are
+  (`docs/mockups/ART-DIRECTION.md`; art with the `pixel-art` kit, `tools/art/ui_art.py`). Panels are
   9-slice images drawn at whole-number scales and sampled nearest, like every terrain texture. The design is
   `openspec/changes/stone-and-wood-ui`; its mockup is `docs/mockups/ui.html`.
 - **Phones**: the source's "collapse to chips" holds. A menu screen fills the phone; the hotbar shrinks to the

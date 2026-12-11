@@ -26,7 +26,7 @@ is unchanged. Paths those texts name (`crates/`, `docs/mockups/`, `tools/audio/`
 | Skill | Upstream origin (per Pale Blue Dot) | Licence |
 | --- | --- | --- |
 | `openspec-verify-change` | OpenSpec CLI 1.13.2 (Tenebris had no verify skill); the override example now names the skill instead of `/opsx:verify` | MIT |
-| `balatro-pixel-art` | Written for the owner's projects (first in Tactical Airsuite), with `scripts/pixelkit.py` and reference sheets | The owner's |
+| `pixel-art` | Pale Blue Dot's `balatro-pixel-art`, renamed here on 2026-12-11. Written for the owner's projects (first in Tactical Airsuite), with `scripts/pixelkit.py` and reference sheets | The owner's |
 | `hand-drawn-illustration` | Written for the owner's projects, after a friend's hand-drawn upgrade icons, with the crayon kit and references | The owner's |
 | `game-ui-frontend` | OpenAI `openai/plugins` game-studio skill via Fleet Command | MIT |
 | `ui-ux-pro-max` | NextLevelBuilder `ui-ux-pro-max-skill` v2.15.0 via Fleet Command | MIT, `LICENSE` beside it; data files keep their own licences |
