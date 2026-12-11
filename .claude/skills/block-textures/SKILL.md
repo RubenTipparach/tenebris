@@ -7,7 +7,7 @@ description: "Make a new terrain block for the Tenebris JS client - a biome's ow
 
 The owner, 2026-11-20: "Never tint a biome. Always draw up new blocks. See
 Pale Blue Dot's skills on effective block generation." The method below is
-Pale Blue Dot's `balatro-pixel-art` skill and its `tools/block_audit.py`,
+Pale Blue Dot's `pixel-art` skill and its `tools/block_audit.py`,
 ported to this repo's stdlib-only generators.
 
 ## The rule

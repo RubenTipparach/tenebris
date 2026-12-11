@@ -30,7 +30,7 @@ Below are Fleet Command's and Crab Breeze's notes and Star Crew's text, unchange
   Sweaft-64 palette. Hull plating, ship walls, ceilings, floors, `panels.json`, `shipkit.js` and the trim rules
   below are Star Crew's and Fleet Command's and do not exist here.
 - **The kit here** (`openspec/changes/stone-and-wood-ui`): `tools/art/ui_art.py` draws every piece pixel by pixel
-  with the `balatro-pixel-art` kit (`.claude/skills/balatro-pixel-art/scripts/pixelkit.py`) into
+  with the `pixel-art` kit (`.claude/skills/pixel-art/scripts/pixelkit.py`) into
   `docs/mockups/ui/` with `slices.json` (each piece's size and 9-slice margins); `tools/art/ui_panels_blend.py`
   renders the stone slab and the wood frame in Blender and pixelates them, the "rendered" variant shown beside the
   drawn one. Fleet Command's `tools/blender/panel_kit.py` and `tools/fonts/` are not copied.

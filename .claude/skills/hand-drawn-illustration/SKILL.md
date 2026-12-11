@@ -10,11 +10,11 @@ metadata:
 
 Copied from Pale Blue Dot (2026-12-10, see `../PROVENANCE.md`). The text below this section is that repository's, unchanged: where it names Pale Blue Dot's crates, `docs/mockups/`, `tools/` scripts, RON files or claude.ai pages, those do not exist here. This section wins where they differ. Tenebris's own rules in `CLAUDE.md` (ASCII-only in-game text, item icons in slot grids, no magic numbers, one code path) come first.
 
-- Tenebris's default icon look is pixel art (`block-textures`, `balatro-pixel-art`, `scripts/gen-item-icons.py`). Use this style only when the owner asks for the hand-drawn look.
+- Tenebris's default icon look is pixel art (`block-textures`, `pixel-art`, `scripts/gen-item-icons.py`). Use this style only when the owner asks for the hand-drawn look.
 - Show the contact sheet for approval before any drawing replaces game art.
 
 > **Retired here (2026-11-12).** The owner asked for the solitaire collection's pixel-art style
-> instead; the mockups' art is now drawn with `balatro-pixel-art`. This skill stays for reference.
+> instead; the mockups' art is now drawn with `pixel-art`. This skill stays for reference.
 
 > **In this repository (Pale Blue Dot).** Copied from `RubenTipparach/rubens-solitare-collection`
 > (`.claude/skills/hand-drawn-illustration`, commit cdb3b24) on 2026-11-11, at the owner's word:
@@ -25,7 +25,7 @@ Copied from Pale Blue Dot (2026-12-10, see `../PROVENANCE.md`). The text below t
 
 > **Retired here for card art (2026-10-21).** The owner: "Rewrite skill based on balatro pixel art and
 > redraw everything in this style". Ships, trick emblems and item icons are now pixel art drawn by
-> the `balatro-pixel-art` skill's kit; `tools/art/*.py` no longer use the crayon kit. This skill stays
+> the `pixel-art` skill's kit; `tools/art/*.py` no longer use the crayon kit. This skill stays
 > for reference and for the owner's other repositories.
 >
 > **In this repository (Tactical Airsuite).** Copied from `RubenTipparach/godot-sandbox`

@@ -34,7 +34,7 @@ note wins where they disagree.
 - **Not useful here**: `--design-system` for a game. Asked "fantasy rpg crafting game" on 2026-11-14 it returned a
   SaaS landing-page pattern (Hero + Features + CTA, Swiss minimalism, trust blue): reject it and take the
   per-domain answers instead. Landing pages, SEO, SaaS, e-commerce, React performance do not apply.
-- **The game's art rules win**: colours come from the Sweaft-64 palette the `balatro-pixel-art` kit draws with;
+- **The game's art rules win**: colours come from the Sweaft-64 palette the `pixel-art` kit draws with;
   textures and pixel art are sampled nearest at whole-number scales (CLAUDE.md, "Terrain textures use nearest
   point sampling"); the quiet screen ("All text is excess on the UI") beats any advice to add labels in play.
 - Don't persist a design system into `design-system/` here: the design lives in `openspec/changes/<name>/`.
